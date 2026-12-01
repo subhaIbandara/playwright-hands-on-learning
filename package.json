@@ -1,0 +1,23 @@
+{
+  "name": "playwright-hands-on-learning",
+  "version": "1.0.0",
+  "description": "A hands-on learning repository dedicated to exploring and practising Playwright with TypeScript. Includes practical exercises, coding examples, automation techniques, real-world testing scenarios, and best practices to build strong end-to-end testing skills. Learning by doing, one test at a time! 🚀",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/subhaIbandara/playwright-hands-on-learning.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/subhaIbandara/playwright-hands-on-learning/issues"
+  },
+  "homepage": "https://github.com/subhaIbandara/playwright-hands-on-learning#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
